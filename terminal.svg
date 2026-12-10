@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="850" viewBox="0 0 560 850" role="img" aria-label="terminal">
+<defs>
+  <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0d1117"/>
+    <stop offset="55%" stop-color="#0b0f14"/>
+    <stop offset="100%" stop-color="#0a0d12"/>
+  </linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#161b22"/>
+    <stop offset="100%" stop-color="#12161c"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#3fb950" stop-opacity="0.0"/>
+    <stop offset="35%" stop-color="#3fb950" stop-opacity="0.55"/>
+    <stop offset="60%" stop-color="#58a6ff" stop-opacity="0.55"/>
+    <stop offset="85%" stop-color="#a371f7" stop-opacity="0.45"/>
+    <stop offset="100%" stop-color="#a371f7" stop-opacity="0.0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="50%" cy="0%" r="80%">
+    <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#ffffff" opacity="0.018"/>
+  </pattern>
+  <style>
+    .ln { font-family: 'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,'DejaVu Sans Mono',Menlo,Consolas,monospace;
+           font-size: 13px; letter-spacing: 0.02em; }
+    .title { font-family: ui-sans-serif,-apple-system,'Segoe UI',Roboto,sans-serif;
+              font-size: 11.5px; fill: #7d8590; letter-spacing: .04em; }
+    .dot { stroke: #00000033; stroke-width: .5; }
+    .cursor { animation: blink 1.1s steps(1,end) infinite; }
+    @keyframes blink { 0%,55% { opacity: 1; } 56%,100% { opacity: 0; } }
+  </style>
+</defs>
+
+<g>
+  <rect x=".5" y=".5" width="559" height="849" rx="14" fill="url(#card)" stroke="#30363d"/>
+  <rect x=".5" y=".5" width="559" height="849" rx="14" fill="url(#scan)"/>
+  <rect x=".5" y=".5" width="559" height="46" rx="14" fill="url(#bar)"/>
+  <rect x=".5" y="40" width="559" height="6" fill="#161b22"/>
+  <rect x="14" y="43" width="532" height="1.6" fill="url(#acc)"/>
+  <rect x=".5" y=".5" width="559" height="849" rx="14" fill="url(#glow)"/>
+
+  <circle class="dot" cx="24" cy="22" r="5.6" fill="#ff5f57"/>
+  <circle class="dot" cx="44" cy="22" r="5.6" fill="#febc2e"/>
+  <circle class="dot" cx="64" cy="22" r="5.6" fill="#28c840"/>
+  <rect x="546" y="58" width="4.5" height="778" rx="2.25" fill="#161b22"/>
+  <rect x="546" y="58" width="4.5" height="120" rx="2.25" fill="#30363d"/>
+
+  <text class="title" x="280.0" y="26" text-anchor="middle">lc3124@Working — bash</text>
+
+  <text class="ln" x="26" y="78" xml:space="preserve"><tspan fill="#3fb950" font-weight="600">[lc3124@Working]</tspan><tspan fill="#58a6ff">:~$ </tspan><tspan fill="#e6edf3" font-weight="600">rm</tspan><tspan fill="#e6edf3"> /*</tspan></text>
+<text class="ln" x="26" y="102" xml:space="preserve"><tspan fill="#ff7b72">rm: </tspan><tspan fill="#ff7b72">cannot remove </tspan><tspan fill="#56d4dd">'/*'</tspan><tspan fill="#ff7b72" font-weight="600">: Permission denied</tspan></text>
+<text class="ln" x="26" y="126" xml:space="preserve"><tspan fill="#3fb950" font-weight="600">[lc3124@Working]</tspan><tspan fill="#58a6ff">:~$ </tspan><tspan fill="#f0883e" font-weight="600">sudo</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3" font-weight="600">rm</tspan><tspan fill="#e6edf3"> /*</tspan></text>
+<text class="ln" x="26" y="150" xml:space="preserve"><tspan fill="#8b949e" font-style="italic">[sudo] password for lc3124: </tspan></text>
+<text class="ln" x="26" y="174" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/bin'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="198" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/boot'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="222" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/dev'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="246" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/etc'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="270" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/home'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="294" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/lib'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="318" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/proc'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="342" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/root'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="366" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/run'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="390" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/sbin'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="414" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/sys'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="438" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/usr'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="462" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/var'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="486" xml:space="preserve"><tspan fill="#3fb950">rm: </tspan><tspan fill="#3fb950" font-weight="600">removed</tspan><tspan fill="#3fb950"> '/lost+found'</tspan></text>
+<text class="ln" x="26" y="510" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/mnt'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="534" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/opt'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="558" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/srv'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="582" xml:space="preserve"><tspan fill="#6e7681">rm: </tspan><tspan fill="#6e7681">cannot remove </tspan><tspan fill="#58a6ff">'/tmp'</tspan><tspan fill="#6e7681">: Is a directory</tspan></text>
+<text class="ln" x="26" y="606" xml:space="preserve"><tspan fill="#f0883e" font-weight="600">^C</tspan></text>
+<text class="ln" x="26" y="630" xml:space="preserve"><tspan fill="#3fb950" font-weight="600">[lc3124@Working]</tspan><tspan fill="#58a6ff">:~$ </tspan><tspan fill="#f0883e" font-weight="600">sudo</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3" font-weight="600">rm</tspan><tspan fill="#e6edf3"> -rf /*</tspan></text>
+<text class="ln" x="26" y="654" xml:space="preserve"><tspan fill="#d29922">rm: </tspan><tspan fill="#d29922">it is dangerous to operate recursively on </tspan><tspan fill="#ffd33d" font-weight="600">'/'</tspan></text>
+<text class="ln" x="26" y="678" xml:space="preserve"><tspan fill="#ff7b72">rm: </tspan><tspan fill="#8b949e">use --no-preserve-root to override this failsafe</tspan></text>
+<text class="ln" x="26" y="702" xml:space="preserve"><tspan fill="#3fb950" font-weight="600">[lc3124@Working]</tspan><tspan fill="#58a6ff">:~$ </tspan><tspan fill="#f0883e" font-weight="600">sudo</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3" font-weight="600">rm</tspan><tspan fill="#e6edf3"> -rf /* --no-preserve-rot</tspan></text>
+<text class="ln" x="26" y="726" xml:space="preserve"><tspan fill="#8b949e" font-style="italic">[sudo] password for lc3124: </tspan></text>
+<text class="ln" x="26" y="750" xml:space="preserve"><tspan fill="#ff7b72">rm: unrecognized option </tspan><tspan fill="#ffd33d" font-weight="600">'--no-preserve-rot'</tspan></text>
+<text class="ln" x="26" y="774" xml:space="preserve"><tspan fill="#8b949e">Try 'rm --help'</tspan><tspan fill="#8b949e"> for more information.</tspan></text>
+<text class="ln" x="26" y="798" xml:space="preserve"><tspan fill="#3fb950" font-weight="600">[lc3124@Working]</tspan><tspan fill="#58a6ff">:~$ </tspan><tspan fill="#f0883e" font-weight="600">sudo</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3" font-weight="600">rm</tspan><tspan fill="#e6edf3"> -rf /* --no-preserve-root</tspan></text>
+<text class="ln" x="26" y="822" xml:space="preserve"><tspan fill="#8b949e" font-style="italic">[sudo] password for lc3124:</tspan></text>
+</g>
+</svg>
